@@ -1,0 +1,5 @@
+# Used for MINST download 
+data/ 
+
+# Model weights
+*.pt
